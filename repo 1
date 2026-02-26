@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="My First HTML Practice Page">
+    <meta name="keywords" content="HTML, CSS, JavaScript">
+    <title>My First Web Page</title>
+</head>
+
+<body style="background-color: #f4f4f4; font-family: Arial;">
+
+    <!-- Main Heading -->
+    <h1 style="color: darkblue; text-align: center;">Welcome to My Web Page</h1>
+
+    <hr>
+
+    <!-- Paragraph -->
+    <p title="This is a simple paragraph">
+        This is my <strong>first</strong> HTML page.
+        I am learning <em>HTML</em> step by step.
+    </p>
+
+    <!-- Link -->
+    <p>
+        Visit 
+        <a href="https://www.wikipedia.org" target="_blank">
+            Wikipedia
+        </a>
+        to learn more.
+    </p>
+
+    <!-- Image -->
+    <h2>Sample Image</h2>
+    <img src="https://www.w3schools.com/html/img_chania.jpg"
+         alt="Beautiful Sea"
+         width="300"
+         height="200">
+
+    <hr>
+
+    <!-- Text Formatting -->
+    <h2>Text Formatting Examples</h2>
+    <p><b>Bold text</b></p>
+    <p><i>Italic text</i></p>
+    <p>H<sub>2</sub>O is the chemical formula for water.</p>
+    <p>E = mc<sup>2</sup></p>
+    <p><mark>Highlighted text</mark></p>
+    <p><del>Deleted text</del></p>
+    <p><ins>Inserted text</ins></p>
+
+    <hr>
+
+    <!-- Preformatted Text -->
+    <h2>Preformatted Text Example</h2>
+    <pre>
+Roses are red,
+Violets are blue,
+HTML is easy,
+And so are you!
+    </pre>
+
+    <hr>
+
+    <!-- Address -->
+    <h2>Contact Information</h2>
+    <address>
+        Written by Habiba<br>
+        Egypt<br>
+        Email: example@email.com
+    </address>
+
+    <!-- Comment Example -->
+    <!-- This is a comment. It will not appear in the browser -->
+
+</body>
+</html>
